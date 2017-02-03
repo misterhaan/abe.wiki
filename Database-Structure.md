@@ -1,0 +1,1 @@
+C-YA’s database structure is defined in `/etc/db/tables/` and `/etc/db/routines/`.  Each file is named the table or routine name with the `sql` extension, and contains exactly one create table / function / procedure query.   
